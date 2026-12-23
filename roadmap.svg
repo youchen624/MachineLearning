@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">從零手刻 AI 開發路線圖 (C/C++)</title>
+  <desc id="svg-desc">從 C/C++ 最底層出發的五步核心路線圖（標示 v0.1 範圍與驗收關卡），以及後續延伸的三條平行分支與底層最佳化部署層。</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: system-ui, -apple-system, "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 13px; fill: #475569; }
+      .legend-text { font-size: 12px; fill: #334155; }
+      .scope-active { font-size: 12px; font-weight: 700; fill: #1d4ed8; }
+      .scope-future { font-size: 12px; font-weight: 600; fill: #64748b; }
+      .badge-text { font-size: 11px; font-weight: 700; fill: #ffffff; letter-spacing: 0.4px; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .card-title-muted { font-size: 16px; font-weight: 700; fill: #334155; }
+      .card-desc { font-size: 12.5px; fill: #475569; }
+      .ext-heading { font-size: 13px; font-weight: 700; fill: #334155; }
+      .branch-title { font-size: 14px; font-weight: 700; fill: #1e293b; }
+      .branch-desc { font-size: 12px; fill: #475569; }
+      .infra-title { font-size: 13px; font-weight: 700; fill: #92400e; }
+      .infra-desc { font-size: 12px; fill: #78350f; }
+      .footer { font-size: 11px; fill: #64748b; }
+    </style>
+
+    <marker id="arrow-active" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-future" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#94a3b8" />
+    </marker>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1120" height="560" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="40" y="42" class="font-sans title">從零手刻 AI 開發路線圖 (C/C++)</text>
+  <text x="40" y="66" class="font-sans subtitle">零外部 AI 框架 · C++17 起步 · 目前專注 v0.1 最基礎函式庫與首個驗收閉環</text>
+
+  
+  <circle cx="740" cy="44" r="5" fill="#2563eb" />
+  <text x="752" y="48" class="font-sans legend-text">v0.1 目前實作</text>
+  <circle cx="860" cy="44" r="5" fill="#059669" />
+  <text x="872" y="48" class="font-sans legend-text">v0.1 驗收關卡</text>
+  <circle cx="980" cy="44" r="5" fill="#94a3b8" />
+  <text x="992" y="48" class="font-sans legend-text">後續階段</text>
+
+  
+  <path d="M 40 112 L 40 105 L 648 105 L 648 112" fill="none" stroke="#2563eb" stroke-width="1.6" />
+  <text x="344" y="96" text-anchor="middle" class="font-sans scope-active">目前範圍：v0.1 最基礎 lib 與驗收閉環（詳見 PLAN.md）</text>
+
+  <path d="M 688 112 L 688 105 L 1080 105 L 1080 112" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" />
+  <text x="884" y="96" text-anchor="middle" class="font-sans scope-future">後續擴充（完成 v0.1 後再展開）</text>
+
+  
+  <g>
+    <rect x="40" y="120" width="176" height="136" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <rect x="68" y="132" width="120" height="22" rx="11" fill="#2563eb" />
+    <text x="128" y="147" text-anchor="middle" class="font-sans badge-text">STEP 1 · 目前</text>
+    <text x="128" y="180" text-anchor="middle" class="font-sans card-title">基盤與 Scalar</text>
+    <line x1="60" y1="194" x2="196" y2="194" stroke="#bfdbfe" stroke-width="1" />
+    <text x="128" y="216" text-anchor="middle" class="font-sans card-desc">型別 / 數值防呆</text>
+    <text x="128" y="237" text-anchor="middle" class="font-sans card-desc">亂數 / 最小測試</text>
+  </g>
+
+  
+  <line x1="216" y1="188" x2="250" y2="188" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrow-active)" />
+
+  
+  <g>
+    <rect x="256" y="120" width="176" height="136" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <rect x="284" y="132" width="120" height="22" rx="11" fill="#2563eb" />
+    <text x="344" y="147" text-anchor="middle" class="font-sans badge-text">STEP 2 · 目前</text>
+    <text x="344" y="180" text-anchor="middle" class="font-sans card-title">Matrix 核心庫</text>
+    <line x1="276" y1="194" x2="412" y2="194" stroke="#bfdbfe" stroke-width="1" />
+    <text x="344" y="216" text-anchor="middle" class="font-sans card-desc">扁平列優先儲存</text>
+    <text x="344" y="237" text-anchor="middle" class="font-sans card-desc">加減乘 / 轉置 / 縮減</text>
+  </g>
+
+  
+  <line x1="432" y1="188" x2="466" y2="188" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrow-active)" />
+
+  
+  <g>
+    <rect x="472" y="120" width="176" height="136" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+    <rect x="500" y="132" width="120" height="22" rx="11" fill="#059669" />
+    <text x="560" y="147" text-anchor="middle" class="font-sans badge-text">STEP 3 · 驗收</text>
+    <text x="560" y="180" text-anchor="middle" class="font-sans card-title">經典 ML 首測</text>
+    <line x1="492" y1="194" x2="628" y2="194" stroke="#a7f3d0" stroke-width="1" />
+    <text x="560" y="216" text-anchor="middle" class="font-sans card-desc">手寫線性迴歸</text>
+    <text x="560" y="237" text-anchor="middle" class="font-sans card-desc">數值微分驗算</text>
+  </g>
+
+  
+  <line x1="648" y1="188" x2="682" y2="188" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-future)" />
+
+  
+  <g>
+    <rect x="688" y="120" width="176" height="136" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" />
+    <rect x="716" y="132" width="120" height="22" rx="11" fill="#64748b" />
+    <text x="776" y="147" text-anchor="middle" class="font-sans badge-text">STEP 4 · 下一站</text>
+    <text x="776" y="180" text-anchor="middle" class="font-sans card-title-muted">計算圖 Graph</text>
+    <line x1="708" y1="194" x2="844" y2="194" stroke="#e2e8f0" stroke-width="1" />
+    <text x="776" y="216" text-anchor="middle" class="font-sans card-desc">動態 DAG 節點</text>
+    <text x="776" y="237" text-anchor="middle" class="font-sans card-desc">反向自動微分</text>
+  </g>
+
+  
+  <line x1="864" y1="188" x2="898" y2="188" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-future)" />
+
+  
+  <g>
+    <rect x="904" y="120" width="176" height="136" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" />
+    <rect x="932" y="132" width="120" height="22" rx="11" fill="#64748b" />
+    <text x="992" y="147" text-anchor="middle" class="font-sans badge-text">STEP 5 · 里程碑</text>
+    <text x="992" y="180" text-anchor="middle" class="font-sans card-title-muted">神經網路 DL</text>
+    <line x1="924" y1="194" x2="1060" y2="194" stroke="#e2e8f0" stroke-width="1" />
+    <text x="992" y="216" text-anchor="middle" class="font-sans card-desc">Module / 最佳化器</text>
+    <text x="992" y="237" text-anchor="middle" class="font-sans card-desc">MLP → CNN</text>
+  </g>
+
+  
+  <line x1="992" y1="256" x2="992" y2="296" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-future)" />
+  <text x="980" y="282" text-anchor="end" class="font-sans legend-text">主線完成後延伸</text>
+
+  
+  <g>
+    <rect x="40" y="302" width="1040" height="140" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="60" y="327" class="font-sans ext-heading">長期延伸分支（依專案需求平行選修 · 對應階段 5）</text>
+
+    
+    <rect x="60" y="342" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+    <text x="220" y="370" text-anchor="middle" class="font-sans branch-title">現代序列模型（Transformer）</text>
+    <text x="220" y="394" text-anchor="middle" class="font-sans branch-desc">Attention / RoPE / Causal Mask</text>
+    <text x="220" y="413" text-anchor="middle" class="font-sans branch-desc">BPE Tokenizer · KV Cache · 權重量化</text>
+
+    
+    <rect x="400" y="342" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+    <text x="560" y="370" text-anchor="middle" class="font-sans branch-title">強化學習（RL）</text>
+    <text x="560" y="394" text-anchor="middle" class="font-sans branch-desc">MDP → Q-Learning → DQN</text>
+    <text x="560" y="413" text-anchor="middle" class="font-sans branch-desc">策略梯度 · 控制與遊戲模擬環境</text>
+
+    
+    <rect x="740" y="342" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+    <text x="900" y="370" text-anchor="middle" class="font-sans branch-title">符號搜尋與混合推理</text>
+    <text x="900" y="394" text-anchor="middle" class="font-sans branch-desc">A* / MCTS / 約束求解器</text>
+    <text x="900" y="413" text-anchor="middle" class="font-sans branch-desc">神經前台 ＋ 確定性符號核心</text>
+  </g>
+
+  
+  <g>
+    <rect x="40" y="462" width="1040" height="64" rx="10" fill="#fefce8" stroke="#d97706" stroke-width="1.2" stroke-dasharray="5 4" />
+    <text x="560" y="488" text-anchor="middle" class="font-sans infra-title">橫跨全層：底層最佳化與部署（效能出現瓶頸時再介入 · 對應階段 6）</text>
+    <text x="560" y="511" text-anchor="middle" class="font-sans infra-desc">Arena 記憶體池 · 迴圈重排 / Tiling · AVX2 SIMD / 多執行緒 · OpenCL / Vulkan · 邊緣 INT8 推論 · .a / .so / .dll 封裝</text>
+  </g>
+
+  
+  <text x="560" y="547" text-anchor="middle" class="font-sans footer">對應文件：PLAN.md | 離線純原生 SVG（無外部字體與網路依賴）</text>
+</svg>
